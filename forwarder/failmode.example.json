@@ -1,0 +1,1 @@
+{"shell":"fail_closed","file_write":"fail_closed","file_read":"fail_open","mcp":"fail_closed"}

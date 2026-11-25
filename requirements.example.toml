@@ -1,0 +1,55 @@
+# >>> SecGuardRail (written by the SecGuardRail installer; do not edit) >>>
+[features]
+hooks = true
+
+[hooks]
+windows_managed_dir = 'C:\ProgramData\SecGuardRail\codex'
+
+[[hooks.PreToolUse]]
+matcher = "^(Bash|apply_patch|Edit|Write|mcp__.*)$"
+
+[[hooks.PreToolUse.hooks]]
+type = "command"
+command = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+command_windows = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+timeout = 15
+statusMessage = "SecGuardRail check"
+
+[[hooks.PostToolUse]]
+matcher = "^(Bash|apply_patch|Edit|Write|mcp__.*)$"
+
+[[hooks.PostToolUse.hooks]]
+type = "command"
+command = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+command_windows = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+timeout = 15
+statusMessage = "SecGuardRail check"
+
+[[hooks.UserPromptSubmit]]
+
+[[hooks.UserPromptSubmit.hooks]]
+type = "command"
+command = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+command_windows = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+timeout = 15
+statusMessage = "SecGuardRail check"
+
+[[hooks.SessionStart]]
+
+[[hooks.SessionStart.hooks]]
+type = "command"
+command = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+command_windows = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+timeout = 15
+statusMessage = "SecGuardRail check"
+
+[[hooks.Stop]]
+
+[[hooks.Stop.hooks]]
+type = "command"
+command = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+command_windows = 'powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\ProgramData\SecGuardRail\codex\forwarder.ps1'
+timeout = 15
+statusMessage = "SecGuardRail check"
+
+# <<< SecGuardRail <<<
