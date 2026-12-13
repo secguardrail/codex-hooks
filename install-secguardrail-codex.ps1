@@ -1,4 +1,4 @@
-# SecGuardRail for Codex CLI (beta), machine-wide install for Windows.
+# SecGuardRail for Codex CLI, machine-wide install for Windows.
 # Run once per device in an elevated PowerShell (Run as administrator):
 #   powershell -NoProfile -ExecutionPolicy Bypass -File .\install-secguardrail-codex.ps1
 # This file holds a deployment key. It can register this device and send
@@ -389,6 +389,6 @@ if (-not $NoCanary) {
   Write-Host 'Live check passed: SecGuardRail denied and recorded the test action.'
 }
 
-Write-Host "SecGuardRail for Codex CLI (beta) installed for device $Device."
+Write-Host "SecGuardRail for Codex CLI installed for device $Device."
 Write-Host "Check: run codex in any folder, then /hooks: the SecGuardRail hooks are listed as managed."
 exit 0

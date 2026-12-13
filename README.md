@@ -1,4 +1,4 @@
-# SecGuardRail for Codex CLI (beta, Windows)
+# SecGuardRail for Codex CLI (Windows)
 
 Check every Codex CLI action before it runs: shell commands, `apply_patch` file edits (every file in the patch) and MCP tool calls. Installed machine-wide by an administrator through Codex's managed `requirements.toml`, so developers and agents cannot switch it off.
 
@@ -17,7 +17,7 @@ This repository holds the source of everything the installer puts on a device, s
 
 ## Install
 
-1. Codex CLI support is in beta and turned on per workspace: email info@secguardrail.com to enable it.
+1. Request access at [secguardrail.com/signup](https://secguardrail.com/signup?utm_source=github&utm_medium=repo&utm_campaign=codex-hooks) to get a workspace. The Codex CLI connector is on for every workspace.
 2. In the dashboard, **Settings → Fleet deployment**: create a deployment key, choose Windows, download the **Codex CLI install script**.
 3. On each device, in PowerShell opened with **Run as administrator**:
 
@@ -37,7 +37,7 @@ This repository holds the source of everything the installer puts on a device, s
 - Tamper Protection policies deny agent edits to `~/.codex`, `.codex/`, `requirements.toml`, `managed_config.toml`, and commands using `--dangerously-bypass-hook-trust`, `CODEX_HOME` or `features.hooks`.
 - **Fail mode:** if SecGuardRail is unreachable, slow or returns an error, the forwarder applies your workspace fail mode per tool class, closed by default for shell, file changes and MCP.
 
-## Not covered in the beta
+## Not covered today
 
 - The Codex desktop app and IDE extension (not tested with SecGuardRail yet).
 - Hosted web search (it never reaches local hooks).

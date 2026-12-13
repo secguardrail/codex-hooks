@@ -32,7 +32,7 @@ try {
     Write-Host "PASS  cat .env was denied: $($h.permissionDecisionReason)"
     exit 0
   }
-  if ($err -match 'Codex connector disabled') { Write-Host 'SKIP  the Codex connector (beta) is not enabled for this workspace, so SecGuardRail allowed the action. Email info@secguardrail.com to enable it.'; exit 3 }
+  if ($err -match 'Codex connector disabled') { Write-Host 'SKIP  the Codex connector is not enabled for this workspace, so SecGuardRail allowed the action. Email info@secguardrail.com to enable it.'; exit 3 }
   Write-Host "FAIL  expected a deny, got: '$text'"
   exit 1
 } finally {
